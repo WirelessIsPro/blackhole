@@ -1,6 +1,6 @@
 ﻿{
-    "version":  "0.1.0",
-    "notes":  "First public build of Blackhole.",
+    "version":  "0.1.1",
+    "notes":  "Update Fix for the Update API",
     "download_url":  "https://WirelessIsPro.github.io/blackhole/Blackhole_0.1.0_x64-setup.exe",
     "published_at":  "2026-12-23"
 }
